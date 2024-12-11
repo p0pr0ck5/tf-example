@@ -1,3 +1,3 @@
-resource "time_sleep" "wait_30_seconds" {
-  create_duration = "30s"
+resource "time_sleep" "wait_13_min" {
+  create_duration = "13m"
 }
