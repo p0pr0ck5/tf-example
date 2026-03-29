@@ -19,3 +19,12 @@ output "pet" {
 output "other_pet" {
   value = random_pet.other_pet.id
 }
+
+resource "random_string" "x" {
+  length = 5242880
+  special = false
+}
+
+output "x" {
+  value = random_string.x.result
+}
